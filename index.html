@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP World final exam review</title>
+<meta name="claude:search" content="A final exam review site for an AP World History class, with tabs for three units. Each unit holds its lecture notes in separate sections with key points, and each unit ends with a mixed flashcard and multiple-choice quiz review. Each unit tab has its own color: clay for Unit 1, blue for Unit 2, wine for Unit 3, with alternating tinted sections and raised note cards. Also called a study guide or unit review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131113);--ink:light-dark(#1b1517,#f2ecee);--soft:light-dark(#5a4f53,#bdb2b6);--line:light-dark(#e2d8db,#3a3034);--card:light-dark(#ffffff,#26201f);--band:#6b1f3a;--deep:#3f1022;--tint:light-dark(#fbeef2,#1f1418);--tint2:light-dark(#f0d3dd,#3a222c);--hi:light-dark(#6b1f3a,#f0a9c0);--acc:#139089;--band2:var(--tint)}
+:root[data-unit=unit-1]{--band:#a2431a;--deep:#5e230b;--tint:light-dark(#fcf0e7,#1f1610);--tint2:light-dark(#f2d6c2,#3d2618);--hi:light-dark(#9a3e16,#f4ab85);--acc:#0d8587}
+:root[data-unit=unit-2]{--band:#1c5596;--deep:#0d2d55;--tint:light-dark(#ebf3fc,#111924);--tint2:light-dark(#cfe0f4,#1c2d42);--hi:light-dark(#1c5596,#93bff0);--acc:#d9481f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:120px;scroll-behavior:smooth}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:linear-gradient(135deg,var(--band),var(--deep));color:#fff;transition:background .3s}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:36px 0 30px}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{color:#f0d9de;max-width:56ch;margin:12px 0 0;font-size:17px}
+.globe{width:100%;max-height:250px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.globe{max-height:170px}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs{gap:8px}
+.tabs button{background:var(--c);color:#fff;border:2px solid #ffffff40;border-bottom:0;border-radius:12px 12px 0 0;padding:12px 22px 10px;min-height:52px;font-weight:700;font-size:16px;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2;box-shadow:inset 0 -4px 0 #0000002a}
+.tabs button small{font-weight:500;font-size:13px;opacity:.85}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--c2);border-color:transparent;box-shadow:inset 0 5px 0 var(--c)}
+.tabs button:hover:not([aria-selected=true]){filter:brightness(1.12)}
+</style>
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>AP World History final exam review</h1>
+        <p>Every lecture from the semester, grouped by unit. Read the notes, then test yourself with the flashcards and quiz at the end of each unit.</p>
+      </div>
+      <svg class="globe" viewBox="0 0 400 250" aria-hidden="true">
+        <defs><clipPath id="c"><circle cx="200" cy="125" r="112"/></clipPath></defs>
+        <circle cx="200" cy="125" r="112" fill="#ffffff1c" stroke="#ffffff55" stroke-width="2"/>
+        <g clip-path="url(#c)" fill="#ffffff" opacity=".55">
+          <path d="M95 60c25-12 52-6 60 10 6 14-8 22-4 36 5 16 22 20 18 40-4 18-22 26-30 46-10-6-14-22-24-32-12-12-30-18-30-38 0-22 -6-50 10-62z"/>
+          <path d="M215 42c30-8 70 0 92 14 18 12 10 28 24 40-14 6-30 0-42 10-10 8-4 24-18 30-16 6-26-8-40-6-12 2-14 18-28 18-10-14 4-30-4-44-6-12-22-14-20-30 2-14 18-28 36-32z"/>
+          <path d="M228 130c18-2 30 10 32 26 2 18-8 36-20 50-10-8-12-24-20-36-8-12-14-22-6-32 4-6 8-8 14-8z"/>
+          <path d="M300 160c14-4 30 2 34 14 2 12-10 20-24 20-12 0-20-8-18-18 0-8 2-14 8-16z"/>
+        </g>
+        <g fill="none" stroke="#f3dde2" stroke-width="1" opacity=".35">
+          <ellipse cx="200" cy="125" rx="112" ry="40"/><ellipse cx="200" cy="125" rx="60" ry="112"/><line x1="88" y1="125" x2="312" y2="125"/><line x1="200" y1="13" x2="200" y2="237"/>
+        </g>
+        <path d="M150 95 C190 60 240 70 262 100" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <path d="M120 150 C170 180 230 170 270 150" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <circle cx="262" cy="100" r="5" fill="#ffd166"/><circle cx="120" cy="150" r="5" fill="#ffd166"/>
+        <g fill="#ffffff" stroke="#00000040" stroke-width="1.5">
+          <path d="M330 40 l10 8 h-20z"/><rect x="321" y="48" width="18" height="3"/><path d="M330 22 v18" stroke="#f3dde2"/><path d="M330 24 l12 7 -12 5z"/>
+        </g>
+      </svg>
+    </div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+  </div>
+</header>
+
+<style>
+.unitnav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--band);box-shadow:0 4px 14px -10px #0006}
+.unitnav .scroll{display:flex;gap:8px;padding:10px 20px}
+.unitnav a{flex:none;text-decoration:none;color:var(--hi);background:var(--tint);border:1px solid var(--tint2);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;min-height:40px;display:flex;align-items:center}
+.unitnav a:hover{background:var(--band);border-color:var(--band);color:#fff}
+.uhead{padding:34px 0 30px;display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}
+.uhead h2{font-size:clamp(34px,4.6vw,48px);color:var(--hi)}
+.uhead p{color:var(--soft);margin:8px 0 0;font-size:17px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stat{background:var(--tint);border:1px solid var(--tint2);border-radius:12px;padding:8px 14px;line-height:1.15}
+.stat b{display:block;font-size:26px;font-family:"Playfair Display",Georgia,serif;color:var(--hi)}
+.stat span{font-size:13px;color:var(--soft)}
+.go{background:var(--acc);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:14px 18px;min-height:44px;box-shadow:0 6px 16px -8px var(--acc)}
+.go:hover{filter:brightness(1.08)}
+.soon{padding:60px 0 90px;text-align:center;color:var(--soft)}
+.soon h2{color:var(--ink);font-size:36px;margin-bottom:8px}
+</style>
+<main id="main"></main>
+
+<style>
+.lec{padding:40px 0 34px;background:var(--bg)}
+.lec:nth-of-type(odd){background:var(--tint)}
+.lhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.wk{background:var(--acc);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px;align-self:center}
+.lhead h3{font-size:clamp(28px,3.4vw,38px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.slide{background:var(--card);border:1px solid var(--tint2);border-top:5px solid var(--band);border-radius:12px;padding:16px 18px 18px;box-shadow:0 1px 2px #0000000d,0 10px 24px -14px #00000045;transition:transform .15s,box-shadow .15s}
+.slide:hover{transform:translateY(-2px);box-shadow:0 1px 2px #0000000d,0 16px 30px -14px #00000055}
+.slide h4{margin:0 0 10px;font-size:17px;color:var(--hi)}
+.slide ul{margin:0;padding-left:18px}.slide li{margin:5px 0}.slide li::marker{color:var(--acc)}
+.extra{grid-column:1/-1;background:linear-gradient(135deg,var(--band),var(--deep));color:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 10px 24px -14px #00000060}
+.extra h4{margin:0 0 8px;font-size:17px}.extra li::marker{color:#ffd166}
+.extra ul{margin:0;padding-left:18px;columns:2 240px}
+.extra li{margin:3px 0;break-inside:avoid}
+.review{background:linear-gradient(135deg,var(--band),var(--deep));color:#fff;padding:48px 0 56px}
+.review h2{font-size:clamp(30px,4vw,42px)}
+.review .sub{color:#ffffffcc;margin:6px 0 18px}
+.mode{display:inline-flex;background:#ffffff1f;border-radius:999px;padding:4px;margin-bottom:18px}
+.mode button{border:0;background:transparent;color:#fff;border-radius:999px;padding:10px 20px;min-height:44px;font-weight:600}
+.mode button[aria-pressed=true]{background:#fff;color:var(--hi)}
+.stage{background:var(--card);color:var(--ink);border-radius:16px;padding:24px;max-width:760px;box-shadow:0 20px 40px -20px #000000a0}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-bottom:12px}
+.tag{background:var(--band2);border-radius:6px;padding:2px 8px;font-weight:600;color:var(--ink)}
+.bar{height:6px;background:var(--band2);border-radius:3px;margin-bottom:16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.card{width:100%;min-height:200px;border:2px solid var(--acc);border-radius:14px;background:var(--card);color:var(--ink);padding:22px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:20px;font-weight:600}
+.card small{font-size:13px;color:var(--acc);font-weight:700}
+.card.on{background:var(--acc);color:#fff}.card.on small{color:#e3fffd}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{border:0;border-radius:10px;padding:10px 18px;min-height:44px;font-weight:600;background:var(--band2);color:var(--ink)}
+.btn.pri{background:var(--acc);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.qq{font-size:20px;font-weight:600;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:12px 14px;min-height:48px;font-size:16px}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt.ok{border-color:#1f9d55;background:light-dark(#e6f6ec,#123222)}
+.opt.no{border-color:#c8323b;background:light-dark(#fbe9ea,#3a1518)}
+.opt:disabled{cursor:default}
+.fb{margin-top:12px;font-weight:600}
+.score{font-size:44px;font-family:"Playfair Display",Georgia,serif;font-weight:800;margin:0}
+.missed{margin:14px 0 0;padding-left:18px}.missed li{margin:8px 0}.missed b{display:block}
+.unitnav a.rv{background:var(--acc);border-color:var(--acc);color:#fff}
+.top{display:inline-block;margin-top:14px;color:var(--acc);font-weight:600;font-size:14px}
+footer{background:var(--deep);color:#f0d9de;padding:22px 0;font-size:14px;margin-top:20px}
+</style>
+<footer><div class="wrap">Mr. Hewitt · AP World History · Millard North High School</div></footer>
+
+<script>
+{
+const units=[
+ {id:'unit-1',name:'Unit 1',c:'#a2431a',c2:'#9a3e16',sub:'Weeks 1–4: early humans to the Roman Empire',lecs:[
+  {id:'rise-humans',wk:'Week 1 Pt. 1',t:'Rise of Humans',s:[
+   ['Human origins',['Begin with pongoids (apes)','Rise in Africa','Intelligent, emotional']],
+   ['Hominids',['Hominids separate from pongoids about 7 million years ago','Walk upright (bipedalism)','Larger brain size than pongoids']],
+   ['Many hominids',['Different hominids coexist and compete (ex: Homo erectus, Neanderthals)','Migrate around the world via ice bridges','Transform their environment']],
+   ['Homo sapiens',['Mark the dawn of modern humans','Highly social, coordinated','Abstract thought, flexible language']]
+  ]},
+  {id:'stone-age',wk:'Week 1 Pt. 2',t:'Life in the Stone Age',s:[
+   ['Paleolithic Era',['Earliest era of humans','Used stone, wood, bone tools','Used fire to cook food, allowing a more varied diet']],
+   ['Hunter-gatherers',['Early humans are hunter-gatherers','Nomadic lifestyle, traveling with food and weather','More leisure time']],
+   ['Society',['Humans live in bands of 20–50 people','Based on extended family networks','More social equality (classless, flexible gender roles)']],
+   ['Culture',['Knowledge passed through oral language','Early signs of human art']],
+   ['Religion',['Animism the first human religion','Focus on spirits to explain natural phenomena']]
+  ]},
+  {id:'neolithic',wk:'Week 1 Pt. 3',t:'Neolithic Revolution',s:[
+   ['Neolithic Revolution',['Birth of farming','Domestication of crops','Permanent homes']],
+   ['Pastoralism',['Pastoralism rises with farming','Domestication of animals','Nomadic shepherds']],
+   ['From farms to cities',['Farming leads to food surplus','Population growth, cities','Surplus allows for job specialization']],
+   ['Civilization',['Large societies develop written language','Leads to organized religion, laws, currency, etc.']],
+   ['Dark side of civilizations',['Inequality','Disease','War over resources']]
+  ],x:['How farming built cities',['Food surplus: one farmer can feed many others','More food = more people','Those people take on other jobs (specialization)','More people in permanent homes = the rise of cities']]},
+  {id:'mesopotamia',wk:'Week 2 Pt. 1',t:'Mesopotamia',s:[
+   ['First cities',['First cities emerge in Mesopotamia','Around modern Iraq','Between two large rivers (Tigris & Euphrates)']],
+   ['Sumer',['First civilization in Mesopotamia (cities of 40–80,000 people)','Group of city-states that trade and share a culture','Great inventors (wheel, plow, etc.)']],
+   ['Cuneiform',['Sumer creates the first written language','Called cuneiform, carved on clay tablets','Records, laws, stories, math, etc.']],
+   ['Government & religion',['Sumer’s cities are theocracies led by priest-kings','Polytheistic religion','Patriarchal: men had more power']],
+   ['Later Mesopotamian powers',['Larger powers emerge after Sumer: Akkadians, Babylonians, Assyrians','Babylonian law: “an eye for an eye”']]
+  ]},
+  {id:'indus',wk:'Week 2 Pt. 2',t:'Indus Valley',s:[
+   ['Harappans',['3300–1300 BCE, up to 5 million people','Untranslated written language','Trade with Mesopotamia','Advanced architecture and sewage']],
+   ['Aryans',['Settle the Indus after the Harappans','Bring Hinduism','Caste system']]
+  ]},
+  {id:'egypt',wk:'Week 2 Pt. 3',t:'Egypt',s:[
+   ['Origins',['People settle along the gentle Nile River','Easy food surplus','Two kingdoms unite to become Egypt (3100 BCE)']],
+   ['Three Kingdoms',['Old Kingdom: Age of Pyramids','Middle Kingdom: cultural golden age','New Kingdom: expansion into surrounding areas']],
+   ['Government',['Organized bureaucracy with government departments','Taxation, large projects (Pyramids of Giza took 100,000 workers 20 years)','Total power of the pharaoh over all aspects of life']],
+   ['Religion',['Created cults for each of their gods','Pharaoh seen as the divine god Horus','Focus on the afterlife']],
+   ['Society',['Pyramid social structure','Large slave population','Better women’s roles than most of the world at the time']]
+  ]},
+  {id:'ancient-china',wk:'Week 3 Pt. 1',t:'Ancient China',s:[
+   ['Early China',['Early China is fractured','Lots of civil war','Majority of people are peasants']],
+   ['Society',['Live with extended family','Strict patriarchy and social classes','Religion of ancestor worship']],
+   ['Philosophies',['Confucianism: duty, respect, morality','Legalism: harsh rules to limit evil humans','Daoism: simple, humble, go with the flow']],
+   ['Government',['Eventually united under an emperor','Mandate of Heaven: emperor supported by the gods','Organized bureaucracy']],
+   ['Innovations',['Develop bronze, cast iron','Coins for currency','Paper','Great Wall to protect against nomads']],
+   ['Silk Road',['China creates silk','Silk Road rises between China and Europe','Largest trade route in the world']]
+  ]},
+  {id:'persia',wk:'Week 3 Pt. 2',t:'Persia',s:[
+   ['Judaism',['Founded in the Middle East','Monotheistic, one God (Yahweh)','Founder Abraham','Jews create the kingdom of Israel']],
+   ['Rise of Persia',['Tribes of nomads near Iran','United by Cyrus the Great','Advantage of horse-riding']],
+   ['First global superpower',['Unite the 3 river valleys under one empire','Free the Jews from Babylon']],
+   ['Religion',['Persians culturally tolerant','Practice monotheistic Zoroastrianism','Free will, struggle between good & evil']],
+   ['Government',['Persian ruler the “King of Kings” (ex: Darius I)','Divide the empire into satrapies','Construct Royal Roads, qanats']]
+  ]},
+  {id:'greece',wk:'Week 4 Pt. 1',t:'Ancient Greece',s:[
+   ['Phoenicians',['Rivals of the Greeks on the Mediterranean','Traders on the Mediterranean','Create the phonetic alphabet']],
+   ['Classical Greece',['Starts around 800 BCE with the poetry of Homer','Separate city-states, often at war','Shared culture and language','Polytheistic pantheon of gods']],
+   ['Athens',['Most influential Greek city-state','Creates a direct democracy','Naturalistic and scientific view of the world']],
+   ['Sparta',['Warrior culture ruled by a king','More egalitarian women’s roles','Rivals of Athens']],
+   ['Greco-Persian Wars',['Persian Empire invades Greece','Greek cities unite to fight','Successfully hold off the Persians']]
+  ]},
+  {id:'alexander',wk:'Week 4 Pt. 2',t:'Alexander the Great',s:[
+   ['Macedonia rises',['Peloponnesian War (Athens vs. Sparta) weakens the Greeks','Macedonia invades the Greek city-states from above','Philip of Macedon conquers & unites the Greeks']],
+   ['Alexander',['Philip’s son Alexander a military genius','Takes power after Philip’s murder','Conquers the Persian Empire and Egypt','Named Emperor of Persia and Pharaoh of Egypt']],
+   ['Hellenism',['Alexander embraces and merges cultures','Spreads Greek culture (Hellenism)','Invades and weakens India']],
+   ['After Alexander',['Civil war in Macedonia after his death','Empire split into pieces among his generals']]
+  ]},
+  {id:'rome',wk:'Week 4 Pt. 3',t:'The Roman Empire',s:[
+   ['Early Rome',['Patriarchy, war-based','Influenced by Hellenism','Overthrow kings, create a representative democracy']],
+   ['Julius Caesar',['A popular general','Becomes consul and dictator of Rome','Killed by Roman senators when he becomes too powerful']],
+   ['Roman Empire',['After Caesar, Octavian becomes the first true emperor','End of democracy, start of the empire','Pax Romana (era of peace & prosperity)']],
+   ['Christianity',['Founded by Jesus in the Roman Empire','Rome persecutes Christians','But later embraces Christianity under Constantine']],
+   ['Fall of Rome',['Capital of the Roman Empire moved east','Germanic tribes conquer the western half (Odoacer & Goths sack Rome)','Eastern half becomes the Byzantine Empire']]
+  ]}
+ ],bank:[
+  ['rise-humans','Where did human origins begin?','Africa',['Europe','Asia','The Americas']],
+  ['rise-humans','What is bipedalism?','Walking upright on two legs',['Using stone tools','Speaking a language','Herding animals']],
+  ['rise-humans','How did hominids differ from pongoids?','They walked upright and had larger brains',['They lived only in trees','They had smaller brains','They never left Africa']],
+  ['rise-humans','How did early humans migrate around the world?','Via ice bridges',['By building ships','Along the Silk Road','On horseback']],
+  ['rise-humans','Which trait marks Homo sapiens?','Abstract thought and flexible language',['Living alone instead of in groups','Smaller brain size','Walking on four legs']],
+  ['stone-age','What was the earliest era of humans?','The Paleolithic Era',['The Neolithic Era','The Classical Age','The Bronze Age']],
+  ['stone-age','How did fire change the human diet?','Cooking food allowed a more varied diet',['It ended hunting','It made farming possible right away','It had no effect on diet']],
+  ['stone-age','How did Paleolithic humans get food?','As nomadic hunter-gatherers',['As farmers in permanent villages','As traders on the Silk Road','By collecting tribute']],
+  ['stone-age','How big were Paleolithic bands?','About 20–50 people',['About 500 people','Millions of people','Only 2–3 people']],
+  ['stone-age','What was Paleolithic society like?','More social equality: classless, with flexible gender roles',['Strict social classes','Ruled by priest-kings','A caste system']],
+  ['stone-age','What was the first human religion?','Animism',['Hinduism','Zoroastrianism','Judaism']],
+  ['neolithic','What was the Neolithic Revolution?','The birth of farming',['The invention of writing','The first human migration','The rise of the Roman Empire']],
+  ['neolithic','What is pastoralism?','Herding domesticated animals',['Growing crops in one place','Hunting and gathering','Trading by sea']],
+  ['neolithic','What did a food surplus allow?','Population growth and job specialization',['A return to hunting and gathering','Smaller populations','The end of permanent homes']],
+  ['neolithic','What did large societies develop after farming?','Written language, organized religion, laws, and currency',['Animism and oral language only','Nomadic bands','Ice bridges']],
+  ['neolithic','Which is a “dark side” of civilization?','Inequality, disease, and war over resources',['More leisure time','Classless societies','Flexible gender roles']],
+  ['mesopotamia','Between which rivers did Mesopotamia develop?','The Tigris & Euphrates',['The Nile & Indus','The Yellow & Yangtze','The Ganges & Indus']],
+  ['mesopotamia','What was the first civilization in Mesopotamia?','Sumer',['Babylon','Assyria','Persia']],
+  ['mesopotamia','What was cuneiform?','The first written language, carved on clay tablets',['A Sumerian god','A type of irrigation','An Egyptian pyramid']],
+  ['mesopotamia','What is a theocracy?','A government led by religious leaders, like priest-kings',['A government elected by citizens','A government run by merchants','A government with no leader']],
+  ['mesopotamia','Which powers came after Sumer in Mesopotamia?','Akkadians, Babylonians, Assyrians',['Harappans, Aryans, Persians','Greeks, Romans, Macedonians','Phoenicians, Spartans, Athenians']],
+  ['mesopotamia','What principle did Babylonian law follow?','“An eye for an eye”',['Innocent until proven guilty','Mandate of Heaven','Free will']],
+  ['indus','What is true about the Harappans’ written language?','It is still untranslated',['It was the first written language','It was the phonetic alphabet','It was carved in cuneiform']],
+  ['indus','What were the Harappans known for building?','Advanced architecture and sewage',['Pyramids','The Great Wall','Royal Roads']],
+  ['indus','What did the Aryans bring to the Indus Valley?','Hinduism and the caste system',['Buddhism and the Silk Road','Zoroastrianism','Democracy']],
+  ['egypt','Why was it easy for Egyptians to get a food surplus?','The gentle Nile River',['The Tigris & Euphrates','Trade with China','Hunting in the desert']],
+  ['egypt','Which Egyptian kingdom was the Age of Pyramids?','The Old Kingdom',['The Middle Kingdom','The New Kingdom','The Upper Kingdom']],
+  ['egypt','How much power did the pharaoh have?','Total power over all aspects of life',['Power shared with an elected senate','Only religious power','Very little; priests ruled']],
+  ['egypt','How did Egyptians view the pharaoh?','As the divine god Horus',['As an elected leader','As a priest-king chosen by city-states','As a prophet of one God']],
+  ['egypt','What was notable about women in Egypt?','They had better roles than most of the world at the time',['They had no rights at all','They ruled every city','They could not own anything']],
+  ['ancient-china','Which Chinese philosophy focuses on duty, respect, and morality?','Confucianism',['Legalism','Daoism','Animism']],
+  ['ancient-china','Which philosophy uses harsh rules to limit evil humans?','Legalism',['Confucianism','Daoism','Zoroastrianism']],
+  ['ancient-china','Which philosophy says to be simple, humble, and go with the flow?','Daoism',['Legalism','Confucianism','Hinduism']],
+  ['ancient-china','What was the Mandate of Heaven?','The belief that the emperor was supported by the gods',['A Chinese law code','The Great Wall','A trade agreement with Europe']],
+  ['ancient-china','Why did China build the Great Wall?','To protect against nomads',['To control the Silk Road','To hold back floods','To separate social classes']],
+  ['ancient-china','What was the Silk Road?','The largest trade route in the world, between China and Europe',['A road built by the Persians','A sea route in the Indian Ocean','A wall in northern China']],
+  ['persia','Who founded Judaism?','Abraham',['Cyrus the Great','Zoroaster','Darius I']],
+  ['persia','Who united the Persian tribes?','Cyrus the Great',['Darius I','Alexander the Great','Abraham']],
+  ['persia','Why is Persia called the first global superpower?','It united the 3 river valleys under one empire',['It conquered China','It invented writing','It defeated Greece']],
+  ['persia','What religion did the Persians practice?','Zoroastrianism, a monotheistic faith of good vs. evil',['Polytheistic Greek religion','Hinduism','Animism']],
+  ['persia','What were satrapies?','Divisions of the Persian Empire',['Persian roads','Persian soldiers','Persian temples']],
+  ['persia','Which Persian projects improved travel and water?','Royal Roads and qanats',['The Great Wall and Grand Canal','Pyramids and temples','Aqueducts and the Colosseum']],
+  ['greece','What did the Phoenicians create?','The phonetic alphabet',['Cuneiform','Direct democracy','Paper']],
+  ['greece','How was classical Greece organized?','Separate city-states with a shared culture and language',['One empire under a single emperor','A caste system','Satrapies ruled by a king']],
+  ['greece','What type of government did Athens create?','A direct democracy',['A theocracy','A military monarchy','An empire']],
+  ['greece','What was Sparta known for?','A warrior culture ruled by a king',['Direct democracy','Inventing the alphabet','Its scientific view of the world']],
+  ['greece','What happened in the Greco-Persian Wars?','Greek cities united and held off the Persians',['Persia conquered all of Greece','Athens and Sparta fought each other','Alexander conquered Persia']],
+  ['alexander','Which war weakened the Greeks before Macedonia invaded?','The Peloponnesian War (Athens vs. Sparta)',['The Greco-Persian Wars','The Punic Wars','The Trojan War']],
+  ['alexander','Who first conquered and united the Greeks?','Philip of Macedon',['Alexander the Great','Cyrus the Great','Julius Caesar']],
+  ['alexander','Which lands did Alexander conquer?','The Persian Empire and Egypt',['Rome and Gaul','China and Japan','Mesopotamia only']],
+  ['alexander','What is Hellenism?','The spread of Greek culture',['Roman law','Persian religion','Egyptian architecture']],
+  ['alexander','What happened to Alexander’s empire after he died?','It split among his generals after civil war',['His son ruled it for centuries','Rome conquered it right away','It became a democracy']],
+  ['rome','What government did early Rome create after overthrowing kings?','A representative democracy',['A direct democracy','A theocracy','An empire']],
+  ['rome','Why was Julius Caesar killed?','Roman senators thought he had become too powerful',['He lost a war to Persia','He converted to Christianity','He tried to restore the kings']],
+  ['rome','Who became Rome’s first true emperor?','Octavian',['Julius Caesar','Constantine','Odoacer']],
+  ['rome','What was the Pax Romana?','An era of Roman peace & prosperity',['A Roman law code','A war with Carthage','The fall of Rome']],
+  ['rome','Which emperor embraced Christianity?','Constantine',['Octavian','Julius Caesar','Nero']],
+  ['rome','What happened to the eastern half of the Roman Empire?','It became the Byzantine Empire',['Germanic tribes conquered it','It became Persia','It became a democracy']]
+ ]},
+ {id:'unit-2',name:'Unit 2',c:'#1c5596',c2:'#1c5596',sub:'Weeks 5–8: Islam, medieval Europe, the Mongols, and the Americas',lecs:[
+  {id:'islam',wk:'Week 5 Pt. 1',t:'Rise of Islam',s:[
+   ['Origins',['Arabia originally polytheistic','Muhammad claims to be the prophet of one God (Allah)','Founds the monotheistic faith of Islam','5 Pillars the basis of Islam']],
+   ['Islamic Empire',['Muhammad unites Arab tribes under Islam','Begins a religious empire','After Muhammad, the Umayyad & Abbasid Dynasties rule the Islamic Empire']],
+   ['Society',['Sharia (religious) law','Cultural tolerance, focus on knowledge']],
+   ['Spread & split',['Islam spreads through conquest, trade, missionaries','Conflict over who should lead after Muhammad','Split between Sunnis & Shiites']],
+   ['Islam in Africa',['Islam migrates to Africa through trade','Elites in kingdoms like Ghana & Mali convert']],
+   ['Turkish Islamic empires',['Groups of Turks embrace Islam','They found new, non-Arab Islamic empires','Ex: Seljuk Turks, Delhi Sultanate']]
+  ]},
+  {id:'india',wk:'Week 5 Pt. 2',t:'India',s:[
+   ['Hinduism',['Many gods, one universal spirit','Reincarnation, karma','Associated with the caste system','Dominant religion in India']],
+   ['Buddhism',['Originates near India','Life is suffering, stop desiring','Spreads east through trade','Two branches: Theravada and Mahayana Buddhism']],
+   ['India',['Early Buddhist & Hindu empires','Later Islamic rule when Turks found the Delhi Sultanate']],
+   ['Indian Ocean trade',['The “Silk Road of the Sea”','Muslim merchants play a key role','Rise of important cities & empires on it','Spread of culture, tech, religion']],
+   ['Spread of religion & people',['Hinduism, Buddhism, Islam in Southeast Asia','Islam in Africa','Diasporic communities of merchants spread out around the world (ex: Muslims in Eastern Africa)']]
+  ]},
+  {id:'dark-ages',wk:'Week 6 Pt. 1',t:'The Dark Ages',s:[
+   ['Western Europe in the Middle Ages',['Decentralized kingdoms','Lack of progress, arts, science','Franks build the largest kingdom']],
+   ['Feudalism',['Kings give out land to lords & knights in return for allegiance','Lords & knights have peasants work their land in return for protection (manorialism)']],
+   ['Roman Catholic Church',['Church unites decentralized Europe','Becomes powerful and wealthy, center of education','Pope the most influential figure in Europe']],
+   ['The Great Schism',['Rome’s Pope tries to control all of Christianity','Eastern and Western Church split','Catholic vs. Eastern Orthodox Church']],
+   ['Vikings',['Invade Europe from Scandinavia','Increase need for peasant protection','Found early cities of Russia (Kievan Rus)']]
+  ]},
+  {id:'crusades',wk:'Week 6 Pt. 2',t:'The Crusades',s:[
+   ['Causes',['Muslim Turks take over the Holy Land','Turks also threaten the Byzantine Empire','Byzantine Empire requests help from the Pope']],
+   ['Participants',['Lords, knights, peasants from Europe','Muslim states (Turks, Arabs, etc.)']],
+   ['Key events',['Christians temporarily take the Holy Land','But Muslims later regain control and keep it','Christian Crusaders later attack Constantinople']],
+   ['Effects',['Increased power of Europe’s kings','Trade of goods/knowledge between the Middle East and Europe','Tension between religious groups']]
+  ]},
+  {id:'mongols',wk:'Week 7 Pt. 1',t:'The Mongols',s:[
+   ['Early Mongols',['Originally separate competing tribes','Horse-riding nomadic pastoralists (herding animals)','Egalitarian social roles']],
+   ['Genghis Khan',['Mongol tribes united by Genghis Khan (Temujin) through alliance and war','Reorganizes tribes into military units loyal to him','Meritocracy based on skill rather than birth']],
+   ['Conquest',['Mongols conquer the Islamic Empire, China, Russia','Advantages of mobility (horses), military tactics, terror','Create the largest land empire ever']],
+   ['Pax Mongolica',['Era of Mongol peace and prosperity','Culturally tolerant','Facilitate growth of trade and spread of ideas, religion']],
+   ['Decline',['Empire splits into separate khanates after Genghis dies','Bubonic plague spreads on Mongol trade routes']]
+  ]},
+  {id:'plague',wk:'Week 7 Pt. 2',t:'Bubonic Plague',s:[
+   ['Black Plague',['Originates from rats, transmitted via fleas to humans','Spread from near China by the Mongols (ex: Caffa)','Spreads on trade routes']],
+   ['Effects',['Society/trade shut down','Blame and targeting of groups like Jews','Decline of feudalism as nobles die and workers are more valued','Later: social mobility, movement to cities']],
+   ['Post-plague Europe',['More powerful kings & centralized kingdoms (less dependent on nobles)','Conflict between these kingdoms and their professional armies','Ex: Hundred Years War between Britain & France']],
+   ['Italian city-states',['Ex: Venice, Florence, Genoa','Establish banks, build ships, sponsor art','Dominate Mediterranean trade between Europe & Asia following the Crusades']],
+   ['Renaissance',['Rediscovery of classical texts (Greek philosophers, etc.)','Artists sponsored by Italian merchants, Catholic Church','Focus less on religion, more on humanity']]
+  ]},
+  {id:'china',wk:'Week 8 Pt. 1',t:'Medieval China',s:[
+   ['Early medieval China',['Cycles of civil war, peasant rebellion','Spread of Buddhism','Influence over & demand tribute from neighbors']],
+   ['Song Dynasty: unification',['Unifies China through promoting Confucianism','And an organized bureaucracy (civil service exam, scholar gentry)']],
+   ['Song Dynasty: economy',['Commercialization, mass production','Manufacturing, iron','Champa rice: easier and faster to grow, leads to population growth']],
+   ['Yuan Dynasty',['Founded by the Mongols when they conquer the Song','Stayed separate from Chinese but kept some of China’s government organization','Devastated by plague']],
+   ['Ming Dynasty',['Restores Chinese rule after the Mongols (Confucianism, exam)','Cultural flourishing (blue & white porcelain)','Zheng He’s voyages show off strength & form connections']]
+  ]},
+  {id:'aztecs-incas',wk:'Week 8 Pt. 2',t:'Aztecs & Incas',s:[
+   ['Aztec Empire: government',['Forms through an alliance of city-states','Brutal conquerors','Decentralized government','Demanded tribute from conquered states']],
+   ['Aztec Empire: society',['Farming society with huge markets','Extensive trade between the various Aztec cities','Human sacrifice central to society and religion']],
+   ['Inca Empire',['Largest civilization in the Americas','Highly centralized government','Mita labor system: forced annual labor as a form of taxation','This enormous, organized state was created with no writing system']],
+   ['Inca & Aztec similarities',['Polytheistic religion','Hierarchical social structure','Gender parallelism: men & women have separate roles, but both valued']]
+  ],x:['Aztec words we still use',['Avocado','Tomato','Guacamole','Chili','Coyote','Chocolate']]}
+ ],bank:[
+  ['islam','What was Arabia’s religion before Muhammad?','Polytheistic, many gods',['Monotheistic Judaism','Buddhism','Christianity']],
+  ['islam','What is the basis of Islam?','The 5 Pillars',['The 95 Theses','The caste system','The civil service exam']],
+  ['islam','Which dynasties ruled the Islamic Empire after Muhammad?','The Umayyad & Abbasid Dynasties',['The Song & Ming Dynasties','The Seljuk & Mughal Dynasties','The Yuan & Tokugawa Dynasties']],
+  ['islam','What caused the split between Sunnis & Shiites?','Conflict over who should lead after Muhammad',['Disagreement over the 5 Pillars','The Crusades','The Mongol conquest']],
+  ['islam','How did Islam spread to Africa?','Through trade, with elites in kingdoms like Ghana & Mali converting',['Through Mongol conquest','Through the Crusades','Through European missionaries']],
+  ['islam','Which of these was a non-Arab Islamic empire founded by Turks?','The Delhi Sultanate',['The Abbasid Dynasty','The Byzantine Empire','The Song Dynasty']],
+  ['india','Which religion has many gods, one universal spirit, and reincarnation & karma?','Hinduism',['Buddhism','Islam','Shinto']],
+  ['india','Which religion is linked to the caste system?','Hinduism',['Buddhism','Islam','Confucianism']],
+  ['india','What is a core Buddhist teaching?','Life is suffering, so stop desiring',['Faith, not deeds, brings salvation','Follow the 5 Pillars','Spirits live in nature']],
+  ['india','How did Buddhism spread east?','Through trade',['Through Mongol conquest','Through the Crusades','Through the Delhi Sultanate']],
+  ['india','Who played a key role in Indian Ocean trade?','Muslim merchants',['Viking traders','Italian city-states','Aztec merchants']],
+  ['india','What is a diasporic community?','A community of merchants who settle far from home, like Muslims in Eastern Africa',['A city-state ruled by merchants','A Buddhist monastery','A group of nomadic herders']],
+  ['dark-ages','Which group built the largest kingdom in medieval Western Europe?','The Franks',['The Vikings','The Mongols','The Byzantines']],
+  ['dark-ages','How did feudalism work?','Kings gave land to lords & knights in return for allegiance',['Kings paid soldiers a salary','Merchants elected the king','The Pope owned all the land']],
+  ['dark-ages','What was manorialism?','Peasants work a lord’s land in return for protection',['Lords pay peasants wages','Kings collect tribute from neighbors','Forced annual labor as taxation']],
+  ['dark-ages','What role did the Catholic Church play in medieval Europe?','It united Europe and was the center of education',['It had little power or wealth','It supported the Vikings','It split Europe into Hindu and Buddhist regions']],
+  ['dark-ages','What was the Great Schism?','The split between the Catholic and Eastern Orthodox Churches',['The split between Sunnis & Shiites','The Protestant Reformation','The split of the Mongol Empire']],
+  ['dark-ages','How did Viking invasions affect Europe?','They increased the need for peasant protection',['They ended feudalism','They spread Islam','They united all of Europe']],
+  ['crusades','What caused the Crusades?','Muslim Turks took the Holy Land and threatened the Byzantine Empire',['The Black Plague','The Great Schism','Mongol invasions of Europe']],
+  ['crusades','Who asked the Pope for help before the Crusades?','The Byzantine Empire',['The Mongols','The Franks','The Abbasid Dynasty']],
+  ['crusades','Who controlled the Holy Land in the end?','Muslims',['European Christians','The Byzantine Empire','The Mongols']],
+  ['crusades','What city did Christian Crusaders later attack?','Constantinople',['Rome','Venice','Baghdad']],
+  ['crusades','Which was an effect of the Crusades?','Trade of goods and knowledge between the Middle East and Europe',['Weaker kings in Europe','Peace between religious groups','The end of the Byzantine Empire’s requests for help']],
+  ['mongols','How did the early Mongols live?','As horse-riding nomadic pastoralists (herding animals)',['As farmers in large cities','As sailors in the Indian Ocean','As merchants on the Mediterranean']],
+  ['mongols','How did Genghis Khan unite the Mongol tribes?','Through alliance and war',['Through a shared religion','Through marriage only','Through a civil service exam']],
+  ['mongols','What does “meritocracy” mean in Genghis Khan’s army?','Rank based on skill rather than birth',['Rank based on family','Rank based on wealth','Rank chosen by the Pope']],
+  ['mongols','What gave the Mongols an advantage in conquest?','Mobility (horses), military tactics, and terror',['Gunpowder and cannons','A huge navy','Help from the Crusaders']],
+  ['mongols','What was the Pax Mongolica?','An era of Mongol peace and prosperity that grew trade',['The Mongol civil war','A Mongol religious law','The Mongol defeat by China']],
+  ['mongols','What happened after Genghis Khan died?','The empire split into separate khanates',['The empire converted to Christianity','China conquered the Mongols right away','The empire became a democracy']],
+  ['plague','How was the Black Plague transmitted to humans?','From rats through fleas',['Through contaminated water','Through mosquitoes','Through spoiled grain']],
+  ['plague','How did the plague spread from near China to Europe?','By the Mongols, along trade routes',['By the Crusaders returning home','By Viking raids','By Aztec traders']],
+  ['plague','How did the plague affect feudalism?','It declined as nobles died and workers became more valued',['It grew much stricter','Nothing changed','Peasants lost all their rights']],
+  ['plague','What happened to kings after the plague?','They became more powerful and less dependent on nobles',['They lost all their power','They were replaced by the Pope','They gave land to the Mongols']],
+  ['plague','Which war was between Britain & France?','The Hundred Years War',['The Thirty Years War','The Seven Years War','The Crusades']],
+  ['plague','Which of these was an Italian city-state?','Venice',['Constantinople','Caffa','Kievan Rus']],
+  ['plague','What was the Renaissance focused on?','Classical texts and humanity more than religion',['Only religious art','Rejecting Greek ideas','Military conquest']],
+  ['china','How did the Song Dynasty unify China?','By promoting Confucianism and an organized bureaucracy',['By Mongol conquest','By converting to Islam','By decentralizing power to lords']],
+  ['china','What was the purpose of the civil service exam?','To choose government officials (scholar gentry) by testing them',['To pick military generals by birth','To test merchants on trade','To choose Buddhist monks']],
+  ['china','Why was Champa rice important?','It was easier and faster to grow, leading to population growth',['It was traded for horses with the Mongols','It ended famine forever','It was only grown for the emperor']],
+  ['china','Who founded the Yuan Dynasty?','The Mongols',['The Song','The Ming','The Turks']],
+  ['china','What was the Ming Dynasty known for?','Restoring Chinese rule, blue & white porcelain, and Zheng He’s voyages',['Being founded by the Mongols','Ending Confucianism','Conquering Europe']],
+  ['china','What did Zheng He’s voyages do?','Showed off China’s strength and formed connections',['Conquered the Americas','Spread the plague to Europe','Brought Buddhism to India']],
+  ['aztecs-incas','How did the Aztec Empire form?','Through an alliance of city-states',['Through Mongol conquest','Through a single emperor’s birthright','Through trade with Spain']],
+  ['aztecs-incas','How did the Aztecs treat conquered states?','They demanded tribute',['They gave them independence','They forced them into the mita labor system','They made them citizens with equal rights']],
+  ['aztecs-incas','What was central to Aztec society and religion?','Human sacrifice',['Monotheism','The caste system','The 5 Pillars']],
+  ['aztecs-incas','Which was the largest civilization in the Americas?','The Inca Empire',['The Aztec Empire','The Mali Empire','The Song Dynasty']],
+  ['aztecs-incas','What was the mita labor system?','Forced annual labor as a form of taxation',['A grant of land with native labor','Peasants working land for protection','Paying tribute in goods']],
+  ['aztecs-incas','What is gender parallelism?','Men & women have separate roles, but both are valued',['Men & women have the same roles','Only men are valued','Women rule over men']],
+  ['aztecs-incas','How did the Aztec and Inca governments differ?','Aztecs were decentralized; Incas were highly centralized',['Aztecs were centralized; Incas were decentralized','Both were democracies','Both were ruled by Spain from the start']]
+ ]},
+ {id:'unit-3',name:'Unit 3',c:'#6b1f3a',c2:'#6b1f3a',sub:'Weeks 9–12: empires, exploration, and revolutions',lecs:[
+  {id:'gunpowder',wk:'Week 9 Pt. 1',t:'Gunpowder Empires',s:[
+   ['Ottoman Empire: rise',['Began as tribes of nomadic Turks','United by Osman the Great','Expanded with gunpowder & cannons','Conquered the Byzantine Empire','“Terror of the Turk”']],
+   ['Ottoman Empire: rule',['Sunni Muslims','Taxed non-Muslims with the jizya tax','Organized government bureaucracy','Christian boys used as government workers or Janissary soldiers']],
+   ['Mughal Empire',['Founded by Sunni Muslim Turks','Conquered India','Organized government/military (zamindars)','Wealthiest empire in the world (trade, taxes)']],
+   ['Safavid Empire',['Founded by Shi’a Turks','Conquered Persia','Forced conversions','Ulamas (religious scholars) helped make religious law','Rivals of the Ottomans, increasing the rift between Sunnis & Shiites']]
+  ],x:['Gunpowder Empire similarities',['Founded by Turks','Used gunpowder to rise to power','Islamic empires','Centralized governments, autocratic rulers','Bureaucracies with professional government workers']]},
+
+  {id:'reformation',wk:'Week 9 Pt. 2',t:'The Reformation',s:[
+   ['Martin Luther',['Monk in the Holy Roman Empire (HRE)','Believed faith more important than deeds','Wrote the 95 Theses criticizing the Catholic Church']],
+   ['Luther’s ideas',['The Bible is the central authority of Christianity, not the Pope','Humans reach salvation/Heaven through faith, not deeds','The Pope makes mistakes, is the antichrist','Christians don’t need a priest to access God','Celibacy sucks']],
+   ['Protestant Reformation',['Inspired by Luther','Questioned the authority of the Catholic Church','New branches of Christianity','Led to revolutions & wars (ex: Thirty Years War)']],
+   ['Counter-Reformation',['Catholic Church condemns Protestants','Created Jesuit missionaries','Inquisitions persecuting non-Catholics (ex: Spanish Inquisition)']],
+   ['Thirty Years War',['Feud between the Catholic HRE and its Protestant states','Other European countries jumped in on both sides','Weakened the HRE and the Catholic Church’s power']],
+   ['King Henry VIII',['Sought a divorce from his wife, denied by the Pope','Became head of his own Church of England','Daughter Elizabeth I became queen of a cultural golden age']]
+  ]},
+
+  {id:'columbian',wk:'Week 10 Pt. 1',t:'Columbian Exchange',s:[
+   ['Age of Exploration',['European kingdoms sponsored explorers','Sought new trade routes, hoping for wealth & colonies','Portugal & Spain led the way']],
+   ['Columbus',['Hired by Spain to find a new route to the “Indies” (Asia)','Landed in the Caribbean','Established the connection between the two hemispheres']],
+   ['Spanish colonies',['Spain created colonies and plantations in the New World','Settlers offered encomiendas: grants of land with forced native labor','Spain created the racial casta system social structure']],
+   ['Columbian Exchange',['Crops, animals, and diseases crossing the globe','Transformed both sides','Smallpox devastated natives in the New World']],
+   ['Fall of the Aztecs & Incas',['Conquered by Spain’s Cortés & Pizarro','Aided by technology, smallpox, & rival tribes','Became colonies of the Spanish Empire']]
+  ]},
+
+  {id:'japan',wk:'Week 10 Pt. 2',t:'Japan',s:[
+   ['Early Japan',['Feudal system with Emperor, daimyo, samurai, & peasants','Strict social structure','Decentralized government']],
+   ['Culture',['Shinto: religion focused on spirits in nature','Highly influenced by China (Confucianism, Buddhism, writing)','Elite culture with women playing an important role']],
+   ['Unification',['Civil war broke out between daimyo across Japan','Tokugawa Ieyasu won with the help of European guns','United all of Japan under his control, became shogun']],
+   ['Tokugawa isolation policy',['Japan threw out Europeans, worried Christianity would threaten Japanese unity','Banned Japanese people from leaving the country','Burning of books, persecution of Christians']],
+   ['Tokugawa Shogunate',['Cultural golden age, era of peace','More centralized government, divided into provinces','Population and economy grew']]
+  ],x:['The samurai code: do you have what it takes?',['Obsession with honor and your reputation','Being kind and polite to people of all classes, including enemies in battle','Control of your emotions, never show anger or fear','Unwavering loyalty to your lord, valuing their life above your own']],},
+
+  {id:'russia',wk:'Week 11 Pt. 1',t:'Russian Empire',s:[
+   ['Origins of Russia',['Early Russian cities (Kievan Rus) founded by Vikings','Russian cities later conquered by Mongols','Moscow grew in power collecting tribute for the Mongols']],
+   ['Russian Empire',['Ivan the Great ended tribute to the Mongols and declared independence, founding the Russian Empire','Ivan the Terrible further centralized Russian authority under the tsar']],
+   ['Romanov Dynasty',['Came to power after Ivan the Terrible, ruled until WWI','Peter the Great: Westernized and modernized Russia’s military and economy, opening up to the rest of the world']],
+   ['Feudalism',['Feudal system with the tsar at the top, boyar nobles, and serfs at the bottom','Grew even more strict under the Romanovs (serfs bound to land)']],
+   ['Russian expansion',['Expanded into Siberia, using gunpowder to subjugate natives','Took land in Asia from empires like China and the Ottomans through treaties and war']]
+  ]},
+
+  {id:'maritime',wk:'Week 11 Pt. 2',t:'Maritime Empires',s:[
+   ['Maritime Empires',['European states created colonies','Empires spread across the world','Portugal created a trading post empire']],
+   ['Mercantilism',['Economic system of Maritime Empires','Competition for limited gold & silver','Want to export more than import','Create colonies to provide resources and buy goods']],
+   ['Joint-stock companies',['Pool money from investors for voyages to split the risk & profits','Sponsored by kingdoms to conduct Indian Ocean trade and colonize','Ex: Dutch East India Company']],
+   ['Atlantic slave trade',['Europeans took slaves from Africa to replace Native American labor in the New World','Often traded by African kingdoms (Asante, Oyo, Kongo, etc.)','Chattel slavery: slaves are property, denied their humanity']],
+   ['Middle Passage',['Millions of slaves died on the horrific 2-month voyage from Africa to the New World','Most slaves taken to the Caribbean or Brazil','Many worked to death harvesting luxury cash crops (sugar, tobacco, etc.)']],
+   ['Resistance & syncretism',['Many slaves resisted capture or started rebellions against their captors','Cultural syncretism: African & European culture blended, including religion, music, and language']]
+  ]},
+
+  {id:'american-rev',wk:'Week 12 Pt. 1',t:'The American Revolution',s:[
+   ['The Enlightenment (1685–1815)',['Inspired by the Renaissance, Reformation, and Scientific Revolution','Focus on reason, challenging authority, natural human rights, belief in progress','Challenged the divine right of European monarchs']],
+   ['Seven Years War',['France & Britain fought over territory in North America','Britain won, then raised taxes on colonists to pay for the war']],
+   ['Motivations for revolution',['Britain raised taxes on goods like stamps and tea','Americans lacked representation in British Parliament','Britain became more controlling and involved in governing the colonies']],
+   ['The war',['War broke out between the American colonies and Britain in 1775','A year into the conflict, America officially declared independence']],
+   ['Results',['After 8 years, America won independence with help from France','Created a democratic government with three branches','But not much social change for women, the poor, or slaves']]
+  ],x:['Enlightenment big ideas',['Reason as a way to understand the world','Belief in natural rights','Challenging traditional authority','Belief in progress of society']],},
+
+  {id:'french-rev',wk:'Week 12 Pt. 2',t:'The French Revolution',s:[
+   ['Causes',['France’s economy struggled after debt from the Seven Years War and American Revolution','Famine and lack of food for commoners','King Louis called a meeting of the Estates General to discuss a new tax']],
+   ['National Assembly',['The Third Estate protested unequal voting power at the meeting','Split off to form their own National Assembly','Issued the Declaration of the Rights of Man, worked on a new constitution']],
+   ['Constitutional monarchy',['Commoners and peasants attacked nobles and their estates','National Assembly reduced the king’s power, creating a constitutional monarchy']],
+   ['War with Europe',['Kings around Europe feared revolution spreading to their countries','Austria & Prussia demanded France restore its king','France declared war on its neighbors']],
+   ['Republic & Reign of Terror',['France eliminated the monarchy and declared itself a democratic republic','In the Reign of Terror, France executed citizens suspected of not supporting the revolution']]
+  ],x:['Common reasons for arrest during the Terror',['Not carrying your “certificate of patriotism”','Not being enthusiastic enough in public','Not using “Citizen” as the form of address']],}
+ ],bank:[
+  ['gunpowder','What tax did the Ottomans place on non-Muslims?','The jizya',['Encomienda','Tribute to the Mongols','The stamp tax']],
+  ['gunpowder','Who were the Janissaries?','Christian boys trained as Ottoman soldiers',['Shi’a religious scholars in Persia','Mughal officials who collected taxes','Nomadic Turks who founded the Safavids']],
+  ['gunpowder','Which empire conquered the Byzantine Empire?','The Ottoman Empire',['The Safavid Empire','The Mughal Empire','The Russian Empire']],
+  ['gunpowder','Which Gunpowder Empire was founded by Shi’a Turks and conquered Persia?','The Safavid Empire',['The Ottoman Empire','The Mughal Empire','The Holy Roman Empire']],
+  ['gunpowder','Which empire was the wealthiest in the world, from trade and taxes?','The Mughal Empire',['The Ottoman Empire','The Safavid Empire','The Russian Empire']],
+  ['gunpowder','Name one thing all three Gunpowder Empires had in common.','Founded by Turks, Islamic, centralized with autocratic rulers',['Founded by Vikings and Christian','Decentralized feudal governments','Democratic governments with three branches']],
+  ['reformation','What did Martin Luther write to criticize the Catholic Church?','The 95 Theses',['The Declaration of the Rights of Man','The Treaty of Westphalia','The Magna Carta']],
+  ['reformation','According to Luther, how do humans reach salvation?','Through faith, not deeds',['Through good deeds and paying the Church','Through obeying the Pope','Through confession to a priest']],
+  ['reformation','Which of these was part of the Counter-Reformation?','Jesuit missionaries and Inquisitions',['The Church of England','The 95 Theses','The National Assembly']],
+  ['reformation','Who fought in the Thirty Years War?','The Catholic HRE and its Protestant states, with other countries joining in',['England and Spain over colonies','The Ottomans and the Safavids','France and Britain over North America']],
+  ['reformation','Why did Henry VIII create the Church of England?','The Pope denied his divorce',['Luther convinced him to become Protestant','To fight in the Thirty Years War','The Jesuits demanded it']],
+  ['columbian','What was an encomienda?','A grant of land with forced native labor',['Spain’s racial social structure','A company that pooled money from investors','A tax on non-Muslims']],
+  ['columbian','What was the casta system?','Spain’s racial social structure in its colonies',['Japan’s feudal class system','Russia’s system of serfdom','The Ottoman bureaucracy']],
+  ['columbian','Where was Columbus trying to go when he sailed for Spain?','A new route to the “Indies” (Asia)',['The Caribbean','Brazil','West Africa']],
+  ['columbian','What devastated Native Americans in the Columbian Exchange?','Smallpox',['Famine','The Thirty Years War','The Middle Passage']],
+  ['columbian','What helped Cortés and Pizarro conquer the Aztecs and Incas?','Technology, smallpox, and rival tribes',['Help from the Portuguese navy','Native peoples welcoming them as allies','Their huge armies of Spanish soldiers alone']],
+  ['japan','What is Shinto?','A Japanese religion focused on spirits in nature',['A Chinese philosophy','The samurai code of honor','A branch of Christianity']],
+  ['japan','What kind of government did early Japan have?','A decentralized feudal system',['A centralized bureaucracy','A democratic republic','A constitutional monarchy']],
+  ['japan','How did Tokugawa Ieyasu win Japan’s civil war?','With the help of European guns',['With help from Mongol armies','By converting to Christianity','By marrying into the Emperor’s family']],
+  ['japan','Why did the Tokugawa throw Europeans out of Japan?','Fear that Christianity would threaten Japanese unity',['Europeans brought smallpox','Japan wanted to trade only with Russia','The Emperor ordered it after a war with Spain']],
+  ['japan','What was Japan like under the Tokugawa Shogunate?','An era of peace, a cultural golden age, and a more centralized government',['Constant civil war between daimyo','A colony of the Spanish Empire','A time of shrinking population and economy']],
+  ['russia','Who founded the early Russian cities of Kievan Rus?','Vikings',['Mongols','Ottomans','The Romanovs']],
+  ['russia','How did Moscow first grow in power?','By collecting tribute for the Mongols',['By building trading posts in India','By conquering the Byzantine Empire','By selling furs to Japan']],
+  ['russia','Who ended tribute to the Mongols and founded the Russian Empire?','Ivan the Great',['Ivan the Terrible','Peter the Great','Osman the Great']],
+  ['russia','What was Peter the Great known for?','Westernizing and modernizing Russia’s military and economy',['Isolating Russia from Europe','Freeing the serfs','Founding Kievan Rus']],
+  ['russia','What happened to serfs under the Romanovs?','Feudalism got stricter and serfs were bound to the land',['They were freed','They became boyar nobles','They gained seats in a parliament']],
+  ['maritime','What is the main goal of mercantilism?','Export more than you import to gain gold & silver',['Import more than you export','Free trade with no colonies','Share gold equally between kingdoms']],
+  ['maritime','How did joint-stock companies work?','Investors pooled money for voyages to split the risk and profits',['Kings paid for every voyage alone','Explorers kept all the profits','The Pope funded voyages']],
+  ['maritime','Which of these is an example of a joint-stock company?','The Dutch East India Company',['The Church of England','The Janissaries','The National Assembly']],
+  ['maritime','What is chattel slavery?','Slavery where people are treated as property',['Temporary labor to pay off a debt','Serfs bound to the land','Native labor on encomiendas']],
+  ['maritime','What was the Middle Passage?','The deadly 2-month voyage carrying enslaved Africans to the New World',['Columbus’s first route to the Caribbean','An Indian Ocean trade route','Russia’s route into Siberia']],
+  ['maritime','Where were most enslaved Africans taken?','The Caribbean or Brazil',['North America','Europe','The Indian Ocean']],
+  ['maritime','What is cultural syncretism?','The blending of cultures, like African & European religion, music, and language',['Forcing people to convert to one religion','A government run by religious scholars','A culture refusing outside influence']],
+  ['american-rev','Which idea from the Enlightenment challenged European monarchs?','Challenging the divine right of kings',['Belief that the Pope rules all kings','Mercantilism','The casta system']],
+  ['american-rev','Why did Britain raise taxes on the American colonists?','To pay for the Seven Years War',['To pay for the Thirty Years War','To fund the Atlantic slave trade','To pay for the French Revolution']],
+  ['american-rev','Which of these was a colonial complaint against Britain?','No representation in British Parliament',['Britain freed all their slaves','Britain banned Christianity','Britain ignored the colonies entirely']],
+  ['american-rev','Which country helped America win independence?','France',['Prussia','Russia','Austria']],
+  ['american-rev','Why do some ask how “revolutionary” the American Revolution was?','It brought little social change for women, the poor, or slaves',['It kept the British king in charge','It created no new government','It ended slavery right away']],
+  ['french-rev','What put France’s economy in trouble before the revolution?','Debt from the Seven Years War and American Revolution',['Debt from the Thirty Years War','Losing its colonies to Spain','Too much gold from mercantilism']],
+  ['french-rev','Why did King Louis call a meeting of the Estates General?','To discuss a new tax',['To elect a new king','To declare war on Austria','To end the Reign of Terror']],
+  ['french-rev','What did the Third Estate form after splitting off?','The National Assembly',['The Estates General','The Jesuits','The Church of England']],
+  ['french-rev','Which document did the National Assembly issue?','The Declaration of the Rights of Man',['The 95 Theses','The Declaration of Independence','The Treaty of Westphalia']],
+  ['french-rev','What did Austria & Prussia demand from France?','That France restore its king',['That France pay its war debts','That France give up its colonies','That France become Protestant']],
+  ['french-rev','What was the Reign of Terror?','France executing citizens suspected of not supporting the revolution',['A Spanish Inquisition against Protestants','Britain taxing its colonies','A slave rebellion in the Caribbean']]
+ ]}
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tabs=document.getElementById('tabs'),main=document.getElementById('main');
+const wks={'unit-1':'Weeks 1–4','unit-2':'Weeks 5–8','unit-3':'Weeks 9–12'};
+tabs.innerHTML=units.map(u=>`<button role="tab" id="t-${u.id}" data-u="${u.id}" style="--c:${u.c};--c2:light-dark(${u.c2},#fff)">${u.name}<small>${wks[u.id]}</small></button>`).join('');
+
+const lecHTML=l=>`<section class="lec" id="${l.id}"><div class="wrap">
+ <div class="lhead"><span class="wk">${esc(l.wk)}</span><h3>${esc(l.t)}</h3></div>
+ <div class="grid">${l.s.map(([h,p])=>`<div class="slide"><h4>${esc(h)}</h4><ul>${p.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}
+ ${l.x?`<div class="extra"><h4>${esc(l.x[0])}</h4><ul>${l.x[1].map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`:''}</div>
+ <a class="top" href="#main">Back to top</a>
+</div></section>`;
+
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let R={};
+const lecName=(u,id)=>u.lecs.find(l=>l.id===id)?.t||'';
+const reviewHTML=u=>`<section class="review" id="review"><div class="wrap">
+ <h2>${u.name} review</h2><p class="sub">${u.bank.length} questions from all ${u.lecs.length} lectures, mixed together.</p>
+ <div class="mode" role="group" aria-label="Review mode"><button data-m="cards" aria-pressed="true">Flashcards</button><button data-m="quiz" aria-pressed="false">Quiz</button></div>
+ <div class="stage" id="stage"></div></div></section>`;
+function startReview(u,mode){
+ R={u,mode,deck:shuf(u.bank),i:0,on:false,score:0,missed:[],done:false};
+ for(const b of document.querySelectorAll('.mode button'))b.setAttribute('aria-pressed',b.dataset.m===mode);
+ draw();
+}
+function draw(){
+ const st=document.getElementById('stage');if(!st)return;
+ const {u,deck,i}=R,n=deck.length,c=deck[i];
+ if(R.mode==='cards'){
+  st.innerHTML=`<div class="meta"><span>Card ${i+1} of ${n}</span><span class="tag">${esc(lecName(u,c[0]))}</span></div>
+  <div class="bar"><i style="width:${(i+1)/n*100}%"></i></div>
+  <button class="card${R.on?' on':''}" id="flip"><small>${R.on?'Answer':'Question · tap to flip'}</small><span>${esc(R.on?c[2]:c[1])}</span></button>
+  <div class="row"><button class="btn" id="prev" ${i?'':'disabled'}>Previous</button><button class="btn pri" id="next" ${i<n-1?'':'disabled'}>Next</button><button class="btn" id="again">Shuffle</button></div>`;
+  return;
+ }
+ if(R.done){
+  const pct=Math.round(R.score/n*100);
+  st.innerHTML=`<p class="score">${R.score} / ${n}</p><p>${pct}% correct${pct>=90?'. Ready for the final!':pct>=70?'. Solid. Review the ones you missed.':'. Go back over the notes above and try again.'}</p>
+  ${R.missed.length?`<h3 style="font-size:20px;margin-top:16px">Review these</h3><ul class="missed">${R.missed.map(m=>`<li><b>${esc(m[1])}</b>${esc(m[2])} <span class="tag">${esc(lecName(u,m[0]))}</span></li>`).join('')}</ul>`:''}
+  <div class="row"><button class="btn pri" id="again">Take a new quiz</button></div>`;
+  return;
+ }
+ if(!R.opts)R.opts=shuf([c[2],...c[3]]);
+ st.innerHTML=`<div class="meta"><span>Question ${i+1} of ${n} · Score ${R.score}</span><span class="tag">${esc(lecName(u,c[0]))}</span></div>
+ <div class="bar"><i style="width:${i/n*100}%"></i></div>
+ <p class="qq">${esc(c[1])}</p>
+ <div class="opts">${R.opts.map((o,k)=>`<button class="opt${R.pickd!=null?(o===c[2]?' ok':k===R.pickd?' no':''):''}" data-k="${k}" ${R.pickd!=null?'disabled':''}>${esc(o)}</button>`).join('')}</div>
+ ${R.pickd!=null?`<p class="fb">${R.opts[R.pickd]===c[2]?'Correct!':'Not quite. The answer is: '+esc(c[2])}</p><div class="row"><button class="btn pri" id="qnext">${i<n-1?'Next question':'See my score'}</button></div>`:''}`;
+}
+
+function show(id){
+ const u=units.find(x=>x.id===id)||units[2];
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.u===u.id);
+ document.documentElement.dataset.unit=u.id;
+ main.innerHTML=u.lecs.length?`<nav class="unitnav"><div class="wrap scroll">${u.lecs.map(l=>`<a href="#${l.id}">${esc(l.t)}</a>`).join('')}${u.bank?'<a class="rv" href="#review">Unit review</a>':''}</div></nav>
+  <div class="wrap"><div class="uhead"><div><h2>${u.name}</h2><p>${esc(u.sub||'')}</p></div><div class="stats"><div class="stat"><b>${u.lecs.length}</b><span>lectures</span></div><div class="stat"><b>${u.bank.length}</b><span>review questions</span></div><a class="go" href="#review">Jump to review</a></div></div></div>${u.lecs.map(lecHTML).join('')}${reviewHTML(u)}`
+  :`<div class="wrap soon"><h2>${u.name}</h2><p>Lectures for this unit are coming soon.</p></div>`;
+ if(u.bank)startReview(u,'cards');
+ try{localStorage.setItem('apwUnit',u.id)}catch(e){}
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(b.dataset.u);history.replaceState(null,'','#'+b.dataset.u)}});
+main.addEventListener('click',e=>{
+ const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.m){startReview(R.u,t.dataset.m);return}
+ const id=t.id;
+ if(id==='flip'){R.on=!R.on}
+ else if(id==='next'){R.i++;R.on=false}
+ else if(id==='prev'){R.i--;R.on=false}
+ else if(id==='again'){startReview(R.u,R.mode);return}
+ else if(t.classList.contains('opt')){R.pickd=+t.dataset.k;const c=R.deck[R.i];if(R.opts[R.pickd]===c[2])R.score++;else R.missed.push(c)}
+ else if(id==='qnext'){R.pickd=null;R.opts=null;if(R.i<R.deck.length-1)R.i++;else R.done=true}
+ else return;
+ draw();
+});
+document.addEventListener('keydown',e=>{
+ if(R.mode!=='cards'||!document.getElementById('stage')||/INPUT|TEXTAREA/.test(e.target.tagName))return;
+ const n=R.deck.length;
+ if(e.key==='ArrowRight'&&R.i<n-1){R.i++;R.on=false;draw()}
+ else if(e.key==='ArrowLeft'&&R.i>0){R.i--;R.on=false;draw()}
+});
+const pick=()=>{const h=location.hash.slice(1);if(units.some(u=>u.id===h))return h;let s;try{s=localStorage.getItem('apwUnit')}catch(e){}return s||'unit-3'};
+show(pick());
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(units.some(u=>u.id===h))show(h)});
+}
+</script>
+</body>
+</html>
